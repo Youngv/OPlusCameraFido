@@ -15,5 +15,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "OPlusCameraFido-LSPosed"
+rootProject.name = "OPlusCameraFido"
 include(":app")

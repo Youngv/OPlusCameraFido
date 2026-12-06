@@ -1,4 +1,4 @@
-# OPlus Camera Passkey (`OPlusCameraFido-LSPosed`)
+# OPlus Camera Passkey (`OPlusCameraFido`)
 
 极简 **Vector / LSPosed** 模块（零权限、无桌面图标），修复 ColorOS / 一加国行自带相机（`com.oplus.camera`）与扫一扫（`com.coloros.ocrscanner`）扫描跨设备 Passkey / 通行密钥二维码（`FIDO:/...`）时无法唤起 Google Play 服务通行密钥弹窗的问题。
 
@@ -23,7 +23,7 @@
 
 ## 使用方法
 
-1. 从 [Releases](https://github.com/Youngv/OPlusCameraFido-LSPosed/releases) 下载并安装最新 APK。
+1. 从 [Releases](https://github.com/Youngv/OPlusCameraFido/releases) 下载并安装最新 APK。
 2. 打开 **Vector**（或 **LSPosed**）管理器 → 启用 **OPlus Camera Passkey**。
 3. 勾选作用域（模块已内置推荐作用域）：
    - `com.oplus.camera`（相机，必选）
