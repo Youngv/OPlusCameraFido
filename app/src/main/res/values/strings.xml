@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OPlus Camera Passkey</string>
+    <string name="module_description">让 ColorOS / 一加自带相机与扫一扫在扫描通行密钥（FIDO:/）二维码时直接唤起 Google Play 服务（支持 Enpass / Credential Manager 等），绕过系统 Fido2ClientCN 限制</string>
+</resources>
